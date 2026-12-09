@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up - Spotify</title>
+</head>
+
+<body>
+  <h1>Sign up to start listening</h1>
+  <form id="registerForm">
+    <fieldset>
+      <legend><b>Account</b></legend>
+      <label for="email"><b>Email address *</b></label><br>
+      <input type="email" id="email" name="email" required><br><br>
+      <label for="password"><b>Password *</b></label><br>
+      <input type="password" id="password" name="password" minlength="10" pattern="(?=.*[A-Za-z])(?=.*[0-9#?!&]).{10,}" required><br>
+      Your password must contain at least<br>
+      1 letter<br>
+      1 number or special character (example: # ? ! &)<br>
+      10 characters<br>
+    </fieldset>
+    <fieldset>
+      <legend><b>Tell us about yourself</b></legend>
+      <label for="name"><b>Name *</b></label><br>
+      This name will appear on your profile<br>
+      <input type="text" id="name" name="name" required><br><br>
+      <label for="birthdate"><b>Date of birth *</b></label><br>
+      <input type="date" id="birthdate" name="birthdate" required><br>
+      <p><b>Gender *</b><br>
+        We use your gender to help personalize our content recommendations and ads for you.<br>
+        <input type="radio" id="man" name="gender" value="man" required>
+        <label for="man">Man</label><br>
+        <input type="radio" id="woman" name="gender" value="woman">
+        <label for="woman">Woman</label><br>
+        <input type="radio" id="nonbinary" name="gender" value="non-binary">
+        <label for="nonbinary">Non-binary</label><br>
+        <input type="radio" id="somethingelse" name="gender" value="something-else">
+        <label for="somethingelse">Something else</label><br>
+        <input type="radio" id="prefernot" name="gender" value="prefer-not-to-say">
+        <label for="prefernot">Prefer not to say</label><br>
+    </fieldset>
+    <fieldset>
+      <legend><b>Terms & Conditions</b></legend>
+      <input type="checkbox" id="nomarket" name="nomarket">
+      <label for="nomarket">I would prefer not to receive marketing emails</label><br><br>
+      <input type="checkbox" id="sharedata" name="sharedata">
+      <label for="sharedata">Share my registration data with content providers for marketing purposes</label>
+      <p><b>Spotify is a personalised service</b></p>
+      <p>By clicking on Sign up, you agree to the <a href="#">Terms and Conditions of Use</a>.</p>
+      <p>By clicking on Sign up, you confirm that you have read how we process your personal data in our <a href="#">Privacy Policy</a>.</p>
+    </fieldset>
+    <button type="submit">Sign up</button>
+    <button type="reset">Clear</button>
+  </form>
+</body>
+
+</html>
